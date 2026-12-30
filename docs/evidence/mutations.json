@@ -1,0 +1,171 @@
+[
+  {
+    "mutation": "strobe_ignored",
+    "what": "DATA write ignores PSTRB (all four byte lanes written)",
+    "mode": "sva",
+    "test": "apb_strobe_test",
+    "expected": [
+      "SVA PER_DATA_LANE_KEEP"
+    ],
+    "error_lines": [
+      "[135000] %Error: apb4_sva.sv:71: Assertion failed in tb_top.dut.u_sva.g_lane[0].PER_DATA_LANE_KEEP: SVA PER_DATA_LANE_KEEP lane 0: masked byte changed 44 -> dd",
+      "%Error: tb/apb4_sva.sv:71: Verilog $stop"
+    ],
+    "observed_first_error": "[135000] %Error: apb4_sva.sv:71: Assertion failed in tb_top.dut.u_sva.g_lane[0].PER_DATA_LANE_KEEP: SVA PER_DATA_LANE_KEEP lane 0: masked byte changed 44 -> dd",
+    "status": "FAIL",
+    "outcome": "DETECTED",
+    "log": "build/mut_strobe_ignored/runs_sva/apb_strobe_test_s1/sim.log",
+    "reproduce": "build/mut_strobe_ignored/sim/simv +UVM_TESTNAME=apb_strobe_test +verilator+seed+1 +UVM_VERBOSITY=UVM_LOW +NUM_TXNS=200 +verilator+coverage+file+build/mut_strobe_ignored/runs_sva/apb_strobe_test_s1/coverage.dat"
+  },
+  {
+    "mutation": "strobe_ignored",
+    "what": "DATA write ignores PSTRB (all four byte lanes written)",
+    "mode": "sb",
+    "test": "apb_strobe_test",
+    "expected": [
+      "\\[SB_RDATA\\]"
+    ],
+    "error_lines": [
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 165000: uvm_test_top.env.sb [SB_RDATA] cycle 16: RD 008 PRDATA expected 11223344 observed aabbccdd",
+      "UVM_ERROR tb/apb_test_pkg.sv(47) @ 165000: uvm_test_top.env.agt.sqr@@seq [SEQ_CHECK] DATA after PSTRB=0000 read 008: expected 11223344 observed aabbccdd slverr=0",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 285000: uvm_test_top.env.sb [SB_RDATA] cycle 28: RD 008 PRDATA expected 112233dd observed aabbccdd",
+      "UVM_ERROR tb/apb_test_pkg.sv(47) @ 285000: uvm_test_top.env.agt.sqr@@seq [SEQ_CHECK] DATA after PSTRB=0001 read 008: expected 112233dd observed aabbccdd slverr=0",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 405000: uvm_test_top.env.sb [SB_RDATA] cycle 40: RD 008 PRDATA expected 1122cc44 observed aabbccdd",
+      "UVM_ERROR tb/apb_test_pkg.sv(47) @ 405000: uvm_test_top.env.agt.sqr@@seq [SEQ_CHECK] DATA after PSTRB=0010 read 008: expected 1122cc44 observed aabbccdd slverr=0"
+    ],
+    "observed_first_error": "UVM_ERROR tb/apb_env_pkg.sv(124) @ 165000: uvm_test_top.env.sb [SB_RDATA] cycle 16: RD 008 PRDATA expected 11223344 observed aabbccdd",
+    "status": "FAIL",
+    "outcome": "DETECTED",
+    "log": "build/mut_strobe_ignored/runs_sb/apb_strobe_test_s1/sim.log",
+    "reproduce": "build/mut_strobe_ignored/sim/simv +UVM_TESTNAME=apb_strobe_test +verilator+seed+1 +UVM_VERBOSITY=UVM_LOW +NUM_TXNS=200 +verilator+coverage+file+build/mut_strobe_ignored/runs_sb/apb_strobe_test_s1/coverage.dat +no_sva"
+  },
+  {
+    "mutation": "w1c_priority",
+    "what": "W1C clear wins over a same-edge qualifying event",
+    "mode": "sva",
+    "test": "apb_irq_test",
+    "expected": [
+      "SVA PER_EVENT_WINS"
+    ],
+    "error_lines": [
+      "[585000] %Error: apb4_sva.sv:78: Assertion failed in tb_top.dut.u_sva.PER_EVENT_WINS: SVA PER_EVENT_WINS: W1C cleared a same-edge captured event",
+      "%Error: tb/apb4_sva.sv:78: Verilog $stop"
+    ],
+    "observed_first_error": "[585000] %Error: apb4_sva.sv:78: Assertion failed in tb_top.dut.u_sva.PER_EVENT_WINS: SVA PER_EVENT_WINS: W1C cleared a same-edge captured event",
+    "status": "FAIL",
+    "outcome": "DETECTED",
+    "log": "build/mut_w1c_priority/runs_sva/apb_irq_test_s1/sim.log",
+    "reproduce": "build/mut_w1c_priority/sim/simv +UVM_TESTNAME=apb_irq_test +verilator+seed+1 +UVM_VERBOSITY=UVM_LOW +NUM_TXNS=200 +verilator+coverage+file+build/mut_w1c_priority/runs_sva/apb_irq_test_s1/coverage.dat"
+  },
+  {
+    "mutation": "w1c_priority",
+    "what": "W1C clear wins over a same-edge qualifying event",
+    "mode": "sb",
+    "test": "apb_irq_test",
+    "expected": [
+      "\\[SB_IRQ\\]"
+    ],
+    "error_lines": [
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 585000: uvm_test_top.env.sb [SB_IRQ] cycle 58: irq_o expected 1 (pending=1 irq_en=1) observed 0",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 595000: uvm_test_top.env.sb [SB_IRQ] cycle 59: irq_o expected 1 (pending=1 irq_en=1) observed 0",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 605000: uvm_test_top.env.sb [SB_IRQ] cycle 60: irq_o expected 1 (pending=1 irq_en=1) observed 0",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 615000: uvm_test_top.env.sb [SB_IRQ] cycle 61: irq_o expected 1 (pending=1 irq_en=1) observed 0",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 615000: uvm_test_top.env.sb [SB_RDATA] cycle 61: RD 010 PRDATA expected 00000001 observed 00000000",
+      "UVM_ERROR tb/apb_test_pkg.sv(47) @ 615000: uvm_test_top.env.agt.sqr@@seq [SEQ_CHECK] event wins over same-edge W1C (pending was 1) read 010: expected 00000001 observed 00000000 slverr=0"
+    ],
+    "observed_first_error": "UVM_ERROR tb/apb_env_pkg.sv(124) @ 585000: uvm_test_top.env.sb [SB_IRQ] cycle 58: irq_o expected 1 (pending=1 irq_en=1) observed 0",
+    "status": "FAIL",
+    "outcome": "DETECTED",
+    "log": "build/mut_w1c_priority/runs_sb/apb_irq_test_s1/sim.log",
+    "reproduce": "build/mut_w1c_priority/sim/simv +UVM_TESTNAME=apb_irq_test +verilator+seed+1 +UVM_VERBOSITY=UVM_LOW +NUM_TXNS=200 +verilator+coverage+file+build/mut_w1c_priority/runs_sb/apb_irq_test_s1/coverage.dat +no_sva"
+  },
+  {
+    "mutation": "pready_stuck_data",
+    "what": "PREADY never asserts for DATA (hung handshake)",
+    "mode": "sva",
+    "test": "apb_smoke_test",
+    "expected": [
+      "SVA PER_NO_HANG"
+    ],
+    "error_lines": [
+      "[135000] %Error: apb4_sva.sv:61: Assertion failed in tb_top.dut.u_sva.PER_NO_HANG: SVA PER_NO_HANG: access stalled more than 2 cycles",
+      "%Error: tb/apb4_sva.sv:61: Verilog $stop"
+    ],
+    "observed_first_error": "[135000] %Error: apb4_sva.sv:61: Assertion failed in tb_top.dut.u_sva.PER_NO_HANG: SVA PER_NO_HANG: access stalled more than 2 cycles",
+    "status": "FAIL",
+    "outcome": "DETECTED",
+    "log": "build/mut_pready_stuck_data/runs_sva/apb_smoke_test_s1/sim.log",
+    "reproduce": "build/mut_pready_stuck_data/sim/simv +UVM_TESTNAME=apb_smoke_test +verilator+seed+1 +UVM_VERBOSITY=UVM_LOW +NUM_TXNS=200 +verilator+coverage+file+build/mut_pready_stuck_data/runs_sva/apb_smoke_test_s1/coverage.dat"
+  },
+  {
+    "mutation": "pready_stuck_data",
+    "what": "PREADY never asserts for DATA (hung handshake)",
+    "mode": "sb",
+    "test": "apb_smoke_test",
+    "expected": [
+      "\\[SB_WAIT\\]",
+      "\\[WATCHDOG\\]"
+    ],
+    "error_lines": [
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 135000: uvm_test_top.env.sb [SB_WAIT] cycle 13: RD 008 access cycle 2: PREADY expected 1 observed 0 (spec waits=2)",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 165000: uvm_test_top.env.sb [SB_WAIT] cycle 16: RD 008 access cycle 2: PREADY expected 1 observed 0 (spec waits=2)",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 195000: uvm_test_top.env.sb [SB_WAIT] cycle 19: RD 008 access cycle 2: PREADY expected 1 observed 0 (spec waits=2)",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 225000: uvm_test_top.env.sb [SB_WAIT] cycle 22: RD 008 access cycle 2: PREADY expected 1 observed 0 (spec waits=2)",
+      "UVM_ERROR tb/apb_env_pkg.sv(124) @ 255000: uvm_test_top.env.sb [SB_WAIT] cycle 25: RD 008 access cycle 2: PREADY expected 1 observed 0 (spec waits=2)",
+      "UVM_FATAL tb/apb_agent_pkg.sv(155) @ 275000: uvm_test_top.env.agt.drv [WATCHDOG] no PREADY after 17 wait cycles: RD addr=008 rdata=00000000 strb=0000 waits=0 err=0        "
+    ],
+    "observed_first_error": "UVM_ERROR tb/apb_env_pkg.sv(124) @ 135000: uvm_test_top.env.sb [SB_WAIT] cycle 13: RD 008 access cycle 2: PREADY expected 1 observed 0 (spec waits=2)",
+    "status": "FAIL",
+    "outcome": "DETECTED",
+    "log": "build/mut_pready_stuck_data/runs_sb/apb_smoke_test_s1/sim.log",
+    "reproduce": "build/mut_pready_stuck_data/sim/simv +UVM_TESTNAME=apb_smoke_test +verilator+seed+1 +UVM_VERBOSITY=UVM_LOW +NUM_TXNS=200 +verilator+coverage+file+build/mut_pready_stuck_data/runs_sb/apb_smoke_test_s1/coverage.dat +no_sva"
+  },
+  {
+    "mutation": "clean",
+    "mode": "sva",
+    "test": "apb_irq_test",
+    "status": "PASS",
+    "outcome": "PASS",
+    "log": "build/mut_clean/sva/apb_irq_test_s1/sim.log"
+  },
+  {
+    "mutation": "clean",
+    "mode": "sb",
+    "test": "apb_irq_test",
+    "status": "PASS",
+    "outcome": "PASS",
+    "log": "build/mut_clean/sb/apb_irq_test_s1/sim.log"
+  },
+  {
+    "mutation": "clean",
+    "mode": "sva",
+    "test": "apb_smoke_test",
+    "status": "PASS",
+    "outcome": "PASS",
+    "log": "build/mut_clean/sva/apb_smoke_test_s1/sim.log"
+  },
+  {
+    "mutation": "clean",
+    "mode": "sb",
+    "test": "apb_smoke_test",
+    "status": "PASS",
+    "outcome": "PASS",
+    "log": "build/mut_clean/sb/apb_smoke_test_s1/sim.log"
+  },
+  {
+    "mutation": "clean",
+    "mode": "sva",
+    "test": "apb_strobe_test",
+    "status": "PASS",
+    "outcome": "PASS",
+    "log": "build/mut_clean/sva/apb_strobe_test_s1/sim.log"
+  },
+  {
+    "mutation": "clean",
+    "mode": "sb",
+    "test": "apb_strobe_test",
+    "status": "PASS",
+    "outcome": "PASS",
+    "log": "build/mut_clean/sb/apb_strobe_test_s1/sim.log"
+  }
+]

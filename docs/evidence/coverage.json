@@ -1,0 +1,457 @@
+{
+  "functional": {
+    "mechanism": "native SystemVerilog covergroups + SVA cover property (Verilator --coverage-user), merged over all regression runs",
+    "bins_total": 84,
+    "bins_hit": 84,
+    "gaps": [],
+    "groups": {
+      "cg_b2b": [
+        {
+          "bin": "cp.rd_rd",
+          "hits": 350,
+          "excluded": null
+        },
+        {
+          "bin": "cp.rd_wr",
+          "hits": 347,
+          "excluded": null
+        },
+        {
+          "bin": "cp.wr_rd",
+          "hits": 361,
+          "excluded": null
+        },
+        {
+          "bin": "cp.wr_wr",
+          "hits": 331,
+          "excluded": null
+        }
+      ],
+      "cg_irq": [
+        {
+          "bin": "cp.auto[IRQ_EVT_CAPTURED_MASKED]",
+          "hits": 358,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_EVT_CAPTURED_UNMASKED]",
+          "hits": 207,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_EVT_CAPTURE_DISABLED]",
+          "hits": 601,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_EVT_ON_CTRL_DISABLE]",
+          "hits": 4,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_EVT_ON_CTRL_ENABLE]",
+          "hits": 3,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_EVT_W1C_COLLISION]",
+          "hits": 5,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_EVT_WHILE_PENDING]",
+          "hits": 525,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_PIN_HIGH]",
+          "hits": 2447,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_STATUS_READ_IRQ]",
+          "hits": 56,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_ST_READ_PENDING]",
+          "hits": 102,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_UNMASK_PENDING]",
+          "hits": 18,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_W1C_CLEAR]",
+          "hits": 29,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_W1C_DATA0]",
+          "hits": 24,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[IRQ_W1C_STRB0_OFF]",
+          "hits": 22,
+          "excluded": null
+        }
+      ],
+      "cg_outcome": [
+        {
+          "bin": "cp.auto[OUT_ALIAS_RD_ERR]",
+          "hits": 76,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[OUT_ALIAS_WR_ERR]",
+          "hits": 82,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[OUT_OK_READ]",
+          "hits": 922,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[OUT_OK_WRITE]",
+          "hits": 668,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[OUT_RO_WRITE_REJECTED]",
+          "hits": 174,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[OUT_UNALIGNED_RD_ERR]",
+          "hits": 74,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[OUT_UNALIGNED_WR_ERR]",
+          "hits": 79,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[OUT_UNMAPPED_RD_ERR]",
+          "hits": 63,
+          "excluded": null
+        },
+        {
+          "bin": "cp.auto[OUT_UNMAPPED_WR_ERR]",
+          "hits": 75,
+          "excluded": null
+        }
+      ],
+      "cg_reset": [
+        {
+          "bin": "cp.idle",
+          "hits": 1,
+          "excluded": null
+        },
+        {
+          "bin": "cp.setup",
+          "hits": 1,
+          "excluded": null
+        },
+        {
+          "bin": "cp.stalled_access",
+          "hits": 1,
+          "excluded": null
+        }
+      ],
+      "cg_strb": [
+        {
+          "bin": "cp.mask[0]",
+          "hits": 17,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[10]",
+          "hits": 12,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[11]",
+          "hits": 9,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[12]",
+          "hits": 13,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[13]",
+          "hits": 10,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[14]",
+          "hits": 9,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[15]",
+          "hits": 37,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[1]",
+          "hits": 8,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[2]",
+          "hits": 12,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[3]",
+          "hits": 12,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[4]",
+          "hits": 7,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[5]",
+          "hits": 6,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[6]",
+          "hits": 11,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[7]",
+          "hits": 16,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[8]",
+          "hits": 9,
+          "excluded": null
+        },
+        {
+          "bin": "cp.mask[9]",
+          "hits": 11,
+          "excluded": null
+        }
+      ],
+      "cg_xfer": [
+        {
+          "bin": "cp_cls.auto[ACLS_ALIAS]",
+          "hits": 158,
+          "excluded": null
+        },
+        {
+          "bin": "cp_cls.auto[ACLS_CTRL]",
+          "hits": 326,
+          "excluded": null
+        },
+        {
+          "bin": "cp_cls.auto[ACLS_DATA]",
+          "hits": 384,
+          "excluded": null
+        },
+        {
+          "bin": "cp_cls.auto[ACLS_IRQ_EN]",
+          "hits": 329,
+          "excluded": null
+        },
+        {
+          "bin": "cp_cls.auto[ACLS_IRQ_ST]",
+          "hits": 350,
+          "excluded": null
+        },
+        {
+          "bin": "cp_cls.auto[ACLS_STATUS]",
+          "hits": 375,
+          "excluded": null
+        },
+        {
+          "bin": "cp_cls.auto[ACLS_UNALIGNED]",
+          "hits": 153,
+          "excluded": null
+        },
+        {
+          "bin": "cp_cls.auto[ACLS_UNMAPPED]",
+          "hits": 138,
+          "excluded": null
+        },
+        {
+          "bin": "cp_op.rd",
+          "hits": 1135,
+          "excluded": null
+        },
+        {
+          "bin": "cp_op.wr",
+          "hits": 1078,
+          "excluded": null
+        },
+        {
+          "bin": "cp_waits.w0",
+          "hits": 655,
+          "excluded": null
+        },
+        {
+          "bin": "cp_waits.w1",
+          "hits": 1174,
+          "excluded": null
+        },
+        {
+          "bin": "cp_waits.w2",
+          "hits": 384,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<rd,auto[ACLS_ALIAS]>",
+          "hits": 76,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<rd,auto[ACLS_CTRL]>",
+          "hits": 174,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<rd,auto[ACLS_DATA]>",
+          "hits": 185,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<rd,auto[ACLS_IRQ_EN]>",
+          "hits": 183,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<rd,auto[ACLS_IRQ_ST]>",
+          "hits": 179,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<rd,auto[ACLS_STATUS]>",
+          "hits": 201,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<rd,auto[ACLS_UNALIGNED]>",
+          "hits": 74,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<rd,auto[ACLS_UNMAPPED]>",
+          "hits": 63,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<wr,auto[ACLS_ALIAS]>",
+          "hits": 82,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<wr,auto[ACLS_CTRL]>",
+          "hits": 152,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<wr,auto[ACLS_DATA]>",
+          "hits": 199,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<wr,auto[ACLS_IRQ_EN]>",
+          "hits": 146,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<wr,auto[ACLS_IRQ_ST]>",
+          "hits": 171,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<wr,auto[ACLS_STATUS]>",
+          "hits": 174,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<wr,auto[ACLS_UNALIGNED]>",
+          "hits": 79,
+          "excluded": null
+        },
+        {
+          "bin": "x_op_cls.<wr,auto[ACLS_UNMAPPED]>",
+          "hits": 75,
+          "excluded": null
+        }
+      ],
+      "sva_cover": [
+        {
+          "bin": "COV_B2B",
+          "hits": 1390,
+          "excluded": null
+        },
+        {
+          "bin": "COV_DATA_CHANGE",
+          "hits": 181,
+          "excluded": null
+        },
+        {
+          "bin": "COV_DATA_WRITE",
+          "hits": 162,
+          "excluded": null
+        },
+        {
+          "bin": "COV_DONE_ERR",
+          "hits": 623,
+          "excluded": null
+        },
+        {
+          "bin": "COV_DONE_READ",
+          "hits": 1135,
+          "excluded": null
+        },
+        {
+          "bin": "COV_EVENT_W1C",
+          "hits": 5,
+          "excluded": null
+        },
+        {
+          "bin": "COV_IN_RESET",
+          "hits": 73,
+          "excluded": null
+        },
+        {
+          "bin": "COV_SETUP",
+          "hits": 2214,
+          "excluded": null
+        },
+        {
+          "bin": "COV_STALL",
+          "hits": 1943,
+          "excluded": null
+        }
+      ]
+    }
+  },
+  "rtl_code_coverage": {
+    "mechanism": "Verilator --coverage-line --coverage-toggle, rtl/ only (tb/ and third_party/ excluded via scripts/coverage.vlt)",
+    "line": {
+      "points": 34,
+      "hit": 34,
+      "missed": []
+    },
+    "toggle": {
+      "points": 352,
+      "hit": 352,
+      "missed": []
+    }
+  }
+}

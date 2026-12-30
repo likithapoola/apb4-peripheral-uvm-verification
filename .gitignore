@@ -1,0 +1,8 @@
+# simulation outputs and fetched dependencies (see scripts/setup_uvm.sh)
+build/
+third_party/
+obj_dir/
+*.vcd
+*.fst
+__pycache__/
+.DS_Store

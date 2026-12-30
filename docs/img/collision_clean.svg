@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="404" font-family="monospace" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="10" y="20" font-size="13" font-weight="bold" fill="#111">Clean RTL: event and W1C on the same edge -&gt; pending stays 1, irq_o stays high</text>
+<text x="10" y="57.0" fill="#111">PCLK</text>
+<line x1="130" y1="68" x2="890" y2="68" stroke="#eee"/>
+<line x1="130.0" y1="62" x2="177.5" y2="62" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="177.5" y1="45" x2="225.0" y2="45" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="177.5" y1="45" x2="177.5" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="225.0" y1="62" x2="272.5" y2="62" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="225.0" y1="45" x2="225.0" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="272.5" y1="45" x2="320.0" y2="45" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="272.5" y1="45" x2="272.5" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="320.0" y1="62" x2="367.5" y2="62" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="320.0" y1="45" x2="320.0" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="367.5" y1="45" x2="415.0" y2="45" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="367.5" y1="45" x2="367.5" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="415.0" y1="62" x2="462.5" y2="62" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="415.0" y1="45" x2="415.0" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="462.5" y1="45" x2="510.0" y2="45" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="462.5" y1="45" x2="462.5" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="510.0" y1="62" x2="557.5" y2="62" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="510.0" y1="45" x2="510.0" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="557.5" y1="45" x2="605.0" y2="45" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="557.5" y1="45" x2="557.5" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="605.0" y1="62" x2="652.5" y2="62" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="605.0" y1="45" x2="605.0" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="652.5" y1="45" x2="700.0" y2="45" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="652.5" y1="45" x2="652.5" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="700.0" y1="62" x2="747.5" y2="62" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="700.0" y1="45" x2="700.0" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="747.5" y1="45" x2="795.0" y2="45" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="747.5" y1="45" x2="747.5" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="795.0" y1="62" x2="842.5" y2="62" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="795.0" y1="45" x2="795.0" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="842.5" y1="45" x2="890.0" y2="45" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="842.5" y1="45" x2="842.5" y2="62" stroke="#1f5fbf" stroke-width="1"/>
+<text x="10" y="87.0" fill="#111">PSEL</text>
+<line x1="130" y1="98" x2="890" y2="98" stroke="#eee"/>
+<line x1="130.0" y1="92" x2="320.0" y2="92" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="320.0" y1="75" x2="605.0" y2="75" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="320.0" y1="75" x2="320.0" y2="92" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="605.0" y1="92" x2="700.0" y2="92" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="605.0" y1="75" x2="605.0" y2="92" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="700.0" y1="75" x2="890.0" y2="75" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="700.0" y1="75" x2="700.0" y2="92" stroke="#1f5fbf" stroke-width="1"/>
+<text x="10" y="117.0" fill="#111">PENABLE</text>
+<line x1="130" y1="128" x2="890" y2="128" stroke="#eee"/>
+<line x1="130.0" y1="122" x2="415.0" y2="122" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="415.0" y1="105" x2="605.0" y2="105" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="415.0" y1="105" x2="415.0" y2="122" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="605.0" y1="122" x2="795.0" y2="122" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="605.0" y1="105" x2="605.0" y2="122" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="795.0" y1="105" x2="890.0" y2="105" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="795.0" y1="105" x2="795.0" y2="122" stroke="#1f5fbf" stroke-width="1"/>
+<text x="10" y="147.0" fill="#111">PWRITE</text>
+<line x1="130" y1="158" x2="890" y2="158" stroke="#eee"/>
+<line x1="130.0" y1="152" x2="320.0" y2="152" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="320.0" y1="135" x2="605.0" y2="135" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="320.0" y1="135" x2="320.0" y2="152" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="605.0" y1="152" x2="890.0" y2="152" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="605.0" y1="135" x2="605.0" y2="152" stroke="#1f5fbf" stroke-width="1"/>
+<text x="10" y="177.0" fill="#111">PADDR</text>
+<line x1="130" y1="188" x2="890" y2="188" stroke="#eee"/>
+<polygon points="132.0,173.5 135.0,165 315.0,165 318.0,173.5 315.0,182 135.0,182" fill="#eef3fb" stroke="#1f5fbf"/>
+<text x="225.0" y="177.5" text-anchor="middle" fill="#111">0</text>
+<polygon points="322.0,173.5 325.0,165 600.0,165 603.0,173.5 600.0,182 325.0,182" fill="#eef3fb" stroke="#1f5fbf"/>
+<text x="462.5" y="177.5" text-anchor="middle" fill="#111">10</text>
+<polygon points="607.0,173.5 610.0,165 695.0,165 698.0,173.5 695.0,182 610.0,182" fill="#eef3fb" stroke="#1f5fbf"/>
+<text x="652.5" y="177.5" text-anchor="middle" fill="#111">0</text>
+<polygon points="702.0,173.5 705.0,165 885.0,165 888.0,173.5 885.0,182 705.0,182" fill="#eef3fb" stroke="#1f5fbf"/>
+<text x="795.0" y="177.5" text-anchor="middle" fill="#111">10</text>
+<text x="10" y="207.0" fill="#111">PWDATA</text>
+<line x1="130" y1="218" x2="890" y2="218" stroke="#eee"/>
+<polygon points="132.0,203.5 135.0,195 315.0,195 318.0,203.5 315.0,212 135.0,212" fill="#eef3fb" stroke="#1f5fbf"/>
+<text x="225.0" y="207.5" text-anchor="middle" fill="#111">0</text>
+<polygon points="322.0,203.5 325.0,195 600.0,195 603.0,203.5 600.0,212 325.0,212" fill="#eef3fb" stroke="#1f5fbf"/>
+<text x="462.5" y="207.5" text-anchor="middle" fill="#111">1</text>
+<polygon points="607.0,203.5 610.0,195 885.0,195 888.0,203.5 885.0,212 610.0,212" fill="#eef3fb" stroke="#1f5fbf"/>
+<text x="747.5" y="207.5" text-anchor="middle" fill="#111">0</text>
+<text x="10" y="237.0" fill="#111">PREADY</text>
+<line x1="130" y1="248" x2="890" y2="248" stroke="#eee"/>
+<line x1="130.0" y1="242" x2="462.5" y2="242" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="462.5" y1="225" x2="557.5" y2="225" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="462.5" y1="225" x2="462.5" y2="242" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="557.5" y1="242" x2="842.5" y2="242" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="557.5" y1="225" x2="557.5" y2="242" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="842.5" y1="225" x2="890.0" y2="225" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="842.5" y1="225" x2="842.5" y2="242" stroke="#1f5fbf" stroke-width="1"/>
+<text x="10" y="267.0" fill="#111">event_i</text>
+<line x1="130" y1="278" x2="890" y2="278" stroke="#eee"/>
+<line x1="130.0" y1="272" x2="139.5" y2="272" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="139.5" y1="255" x2="234.5" y2="255" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="139.5" y1="255" x2="139.5" y2="272" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="234.5" y1="272" x2="519.5" y2="272" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="234.5" y1="255" x2="234.5" y2="272" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="519.5" y1="255" x2="614.5" y2="255" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="519.5" y1="255" x2="519.5" y2="272" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="614.5" y1="272" x2="890.0" y2="272" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="614.5" y1="255" x2="614.5" y2="272" stroke="#1f5fbf" stroke-width="1"/>
+<text x="10" y="297.0" fill="#111">pending_q</text>
+<line x1="130" y1="308" x2="890" y2="308" stroke="#eee"/>
+<line x1="130.0" y1="302" x2="177.5" y2="302" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="177.5" y1="285" x2="890.0" y2="285" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="177.5" y1="285" x2="177.5" y2="302" stroke="#1f5fbf" stroke-width="1"/>
+<text x="10" y="327.0" fill="#111">irq_en_q</text>
+<line x1="130" y1="338" x2="890" y2="338" stroke="#eee"/>
+<line x1="130.0" y1="315" x2="890.0" y2="315" stroke="#1f5fbf" stroke-width="2"/>
+<text x="10" y="357.0" fill="#111">irq_o</text>
+<line x1="130" y1="368" x2="890" y2="368" stroke="#eee"/>
+<line x1="130.0" y1="362" x2="177.5" y2="362" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="177.5" y1="345" x2="890.0" y2="345" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="177.5" y1="345" x2="177.5" y2="362" stroke="#1f5fbf" stroke-width="1"/>
+<line x1="557.5" y1="34" x2="557.5" y2="376" stroke="#d35400" stroke-dasharray="4,3"/>
+<text x="561.5" y="386" text-anchor="start" fill="#d35400">completion edge: W1C + event</text>
+</svg>

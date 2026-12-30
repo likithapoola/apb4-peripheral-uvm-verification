@@ -1,0 +1,51 @@
+name: smoke
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y git make autoconf g++ flex bison help2man perl python3 \
+            libfl2 libfl-dev zlib1g zlib1g-dev z3
+
+      - name: Cache Verilator v5.054
+        id: cache-verilator
+        uses: actions/cache@v4
+        with:
+          path: ~/verilator
+          key: verilator-v5.054-${{ runner.os }}-${{ runner.arch }}
+
+      - name: Build Verilator v5.054
+        if: steps.cache-verilator.outputs.cache-hit != 'true'
+        run: scripts/ci_build_verilator.sh "$HOME/verilator"
+
+      - name: Tool versions
+        run: |
+          echo "$HOME/verilator/bin" >> "$GITHUB_PATH"
+          "$HOME/verilator/bin/verilator" --version
+          z3 --version
+
+      - name: Fetch pinned UVM
+        run: make setup
+
+      - name: Probe, lint, smoke, regression, coverage
+        run: make probe lint smoke regress coverage JOBS=4   # 4 vCPU / 16 GB runner; -j10 g++ OOMs in 8 GB
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: regression-results
+          path: |
+            build/regress/summary.md
+            build/regress/results.json
+            build/coverage/coverage_report.md
+            build/regress/runs/*/sim.log
